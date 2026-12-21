@@ -32,7 +32,7 @@ h1{overflow-wrap:break-word;hyphens:manual;font-family:var(--font-head);font-wei
 .photo{margin:0;position:relative;aspect-ratio:4/5;display:grid;place-items:center;background:var(--photo-bg,rgba(0,0,0,.06));border-radius:var(--radius,14px);overflow:hidden;isolation:isolate}
 .photo svg.mugart{width:80%;height:auto;color:var(--stroke,var(--accent));overflow:visible;transform:var(--tilt,none);transition:transform .35s ease-out;filter:drop-shadow(0 22px 26px rgba(0,0,0,.28))}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}
-.photo figcaption{position:absolute;left:0;right:0;bottom:1rem;text-align:center;font-family:var(--font-ui,var(--font-body));font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);z-index:1}
+.photo figcaption{position:absolute;left:16%;right:16%;bottom:12%;text-align:center;font-family:var(--font-ui,var(--font-body));font-size:.7rem;line-height:1.35;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);z-index:1}
 
 /* ---------- главные факты ---------- */
 .keyfacts{list-style:none;margin:0 0 clamp(2.5rem,5vw,4rem);padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
