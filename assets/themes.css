@@ -902,3 +902,345 @@
 .theme-perehod .photo{border:1px solid var(--accent)}
 .theme-perehod .keyfacts li{border-left:4px solid var(--accent)}
 .theme-perehod .hero-text::after{content:"";display:block;margin-top:1.3rem;height:12px;width:220px;background:radial-gradient(circle at 6px 6px,var(--accent) 3.5px,transparent 4px) 0 0/22px 12px}
+
+
+/* ==========================================================
+   Четвёртая очередь — оформление заводов
+   ========================================================== */
+/* Стеклозавод «Тарбеклаас», Таллин */
+.theme-tarbeklaas{--bg:#14100c;--ink:#f1e6d6;--muted:#c4b298;--accent:#d9934a;--accent2:#8fb3c4;--panel:#1e1812;--line:rgba(217,147,74,.25);--font-head:"Tenor Sans",sans-serif;--font-body:"Ysabeau",sans-serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#f6d4a8;--mark-bg:#d9934a26;--mark-ink:#fff;--yr-ink:#d9934a;--bar-bg:#0c0907;--photo-bg:radial-gradient(circle at 50% 40%,#5a3a1e,#0c0907 80%)}
+.theme-tarbeklaas{background-image:radial-gradient(900px 500px at 85% -10%,#d9934a30,transparent 70%),radial-gradient(700px 400px at 0% 40%,#8fb3c41f,transparent 70%)}
+.theme-tarbeklaas .hero-text{border-left:8px solid var(--accent);padding-left:1.4rem}
+.theme-tarbeklaas .photo{border-radius:28px;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.theme-tarbeklaas .keyfacts li{border-left:4px solid var(--accent)}
+
+/* Ливанский стекольный завод (LSF) */
+.theme-lsf{--bg:#eef1ee;--ink:#1f2a24;--muted:#56645c;--accent:#8a1a2a;--accent2:#4a6b5a;--panel:#fff;--line:rgba(138,26,42,.18);--font-head:"Cuprum",sans-serif;--font-body:"Merriweather",serif;--fs:18px;--head-weight:700;--radius:10px;--stroke:#1f2a24;--mark-bg:#8a1a2a26;--mark-ink:inherit;--yr-ink:#8a1a2a;--bar-bg:#8a1a2a;--photo-bg:linear-gradient(180deg,#fff 0 40%,#8a1a2a 40% 60%,#fff 60%)}
+.theme-lsf{background-image:linear-gradient(#1f2a240d 1px,transparent 1px),linear-gradient(90deg,#1f2a240d 1px,transparent 1px);background-size:28px 28px}
+.theme-lsf .hero{background:#8a1a2a;color:#fff;padding:clamp(1.6rem,4vw,3rem);border-radius:calc(var(--radius) + 6px);overflow:hidden}.theme-lsf .hero .kicker,.theme-lsf .hero .tags span{color:#f2e6d6;border-color:#f2e6d6}.theme-lsf .hero .sub{color:#fff;opacity:.82}@media (max-width:560px){.theme-lsf .hero{padding:1.3rem 1.1rem 1.6rem}}
+.theme-lsf .photo{border:1px solid var(--accent)}
+.theme-lsf .keyfacts li{border-top:4px solid var(--accent)}
+.theme-lsf h1{text-transform:uppercase;letter-spacing:.05em;font-size:clamp(2rem,4.8vw,3.8rem)}
+.theme-lsf .hero-text::after{content:"";display:block;margin-top:1.3rem;height:6px;width:160px;background:linear-gradient(90deg,var(--accent) 0 60%,var(--accent2) 60%)}
+
+/* Krosno — Krośnieńskie Huty Szkła */
+.theme-krosno{--bg:#fbf8f2;--ink:#3a0d12;--muted:#6a4a4c;--accent:#b3121b;--accent2:#c9a043;--panel:#fff;--line:rgba(179,18,27,.16);--font-head:"Playfair Display SC",serif;--font-body:"Lora",serif;--fs:18px;--head-weight:700;--radius:10px;--stroke:#3a0d12;--mark-bg:#b3121b26;--mark-ink:inherit;--yr-ink:#b3121b;--bar-bg:#3a0d12;--photo-bg:radial-gradient(circle,#fff 50%,#f6e6c4 51% 54%,#fff 55%)}
+.theme-krosno .hero{border:1px solid var(--accent);outline:5px double #b3121b55;outline-offset:6px;padding:clamp(1.4rem,4vw,2.6rem)}@media (max-width:560px){.theme-krosno .hero{outline-offset:3px;padding:1.2rem 1rem}}
+.theme-krosno .photo{border-radius:50%/44%;border:2px solid var(--accent);box-shadow:0 0 0 8px var(--panel),0 0 0 9px var(--accent)}
+.theme-krosno .keyfacts li{border:2px solid var(--accent);box-shadow:inset 0 0 0 4px var(--panel),inset 0 0 0 5px var(--accent)}
+.theme-krosno .hero-text::after{content:"◆";display:block;margin-top:1.1rem;color:var(--accent);letter-spacing:.6em;font-size:.8rem;border-top:1px solid var(--accent);padding-top:.5rem;width:220px}
+
+/* Ritzenhoff Cristal, Марсберг */
+.theme-ritzenhoff{--bg:#f7f6f2;--ink:#16202a;--muted:#56606a;--accent:#b08a3e;--accent2:#2a5a7a;--panel:#fff;--line:rgba(22,32,42,.12);--font-head:"Cormorant",serif;--font-body:"Jost",sans-serif;--fs:18px;--head-weight:700;--radius:10px;--stroke:#16202a;--mark-bg:#b08a3e26;--mark-ink:inherit;--yr-ink:#b08a3e;--bar-bg:#16202a;--photo-bg:linear-gradient(135deg,#fff,#eceae2 50%,#fff)}
+.theme-ritzenhoff .hero-text{border-left:8px solid var(--accent);padding-left:1.4rem}
+.theme-ritzenhoff .photo{border:1px solid var(--accent);outline:1px solid var(--accent);outline-offset:-10px}
+.theme-ritzenhoff .keyfacts li{border:1px solid var(--line)}
+.theme-ritzenhoff h1{font-style:italic}
+
+/* Польская свечная мануфактура */
+.theme-candle{--bg:#1c1208;--ink:#f6e8cc;--muted:#cdb48c;--accent:#f2a83a;--accent2:#fff1c8;--panel:#26190c;--line:rgba(242,168,58,.26);--font-head:"Bad Script",cursive;--font-body:"Mulish",sans-serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#ffe2a0;--mark-bg:#f2a83a26;--mark-ink:#fff;--yr-ink:#f2a83a;--bar-bg:#100a04;--photo-bg:radial-gradient(circle at 50% 30%,#ffcf6a 0 4%,#a0561a 12%,#1c1208 62%)}
+.theme-candle{background-image:radial-gradient(900px 500px at 85% -10%,#f2a83a30,transparent 70%),radial-gradient(700px 400px at 0% 40%,#fff1c81f,transparent 70%)}
+.theme-candle .photo{border-radius:50% 50% 12px 12px/34% 34% 12px 12px;border:3px solid var(--accent)}
+.theme-candle .keyfacts li{border:1px solid var(--line);border-radius:999px 999px 18px 18px;text-align:center;padding-top:1.5rem}
+.theme-candle h1{background:linear-gradient(100deg,#f2a83a,#fff1c8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.theme-candle .hero-text::after{content:"";display:block;margin-top:1.3rem;height:12px;width:220px;background:radial-gradient(circle at 6px 6px,var(--accent) 3.5px,transparent 4px) 0 0/22px 12px}
+.theme-candle h1{font-size:clamp(2.4rem,5.4vw,4.2rem)}
+
+/* Фирменная посуда Heineken */
+.theme-heineken{--bg:#f4f8f2;--ink:#0d2a14;--muted:#4a6050;--accent:#007a3d;--accent2:#d4121b;--panel:#fff;--line:rgba(0,122,61,.16);--font-head:"Montserrat Alternates",sans-serif;--font-body:"Montserrat",sans-serif;--fs:17.5px;--head-weight:700;--radius:10px;--stroke:#0d2a14;--mark-bg:#007a3d26;--mark-ink:inherit;--yr-ink:#007a3d;--bar-bg:#0d2a14;--photo-bg:radial-gradient(circle at 50% 45%,#fff 0 40%,#e2f0e4 70%)}
+.theme-heineken{background-image:radial-gradient(#0d2a1414 1.2px,transparent 1.6px);background-size:16px 16px}
+.theme-heineken .hero{background:#007a3d;color:#fff;padding:clamp(1.6rem,4vw,3rem);border-radius:calc(var(--radius) + 6px);overflow:hidden}.theme-heineken .hero .kicker,.theme-heineken .hero .tags span{color:#ffd8d8;border-color:#ffd8d8}.theme-heineken .hero .sub{color:#fff;opacity:.82}@media (max-width:560px){.theme-heineken .hero{padding:1.3rem 1.1rem 1.6rem}}
+.theme-heineken .photo{border-radius:28px;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.theme-heineken .keyfacts li{background:var(--accent);color:#fff;--k-ink:#fff}.theme-heineken .keyfacts li .k{opacity:.8}
+.theme-heineken .hero-text::after{content:"★ ★ ★";display:block;margin-top:1rem;color:var(--accent);letter-spacing:.4em;font-size:.9rem}
+
+/* Brouwerij Bosteels · Pauwel Kwak */
+.theme-kwak{--bg:#2a1a0c;--ink:#f6e8cc;--muted:#d4bc94;--accent:#e8962a;--accent2:#8a5a2a;--panel:#36230f;--line:rgba(232,150,42,.25);--font-head:"Seymour One",sans-serif;--font-body:"Arsenal",sans-serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#f6d8a0;--mark-bg:#e8962a26;--mark-ink:#fff;--yr-ink:#e8962a;--bar-bg:#180e04;--photo-bg:repeating-linear-gradient(90deg,#4a2e14 0 22px,#3a2410 22px 26px)}
+.theme-kwak{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.theme-kwak .hero{background:#8a3a0a;color:#fff;padding:clamp(1.6rem,4vw,3rem);border-radius:calc(var(--radius) + 6px);overflow:hidden}.theme-kwak .hero .kicker,.theme-kwak .hero .tags span{color:#ffd38a;border-color:#ffd38a}.theme-kwak .hero .sub{color:#fff;opacity:.82}@media (max-width:560px){.theme-kwak .hero{padding:1.3rem 1.1rem 1.6rem}}
+.theme-kwak .photo{border-radius:50% 50% 12px 12px/34% 34% 12px 12px;border:3px solid var(--accent)}
+.theme-kwak .keyfacts li{border:2px solid var(--ink);box-shadow:6px 6px 0 var(--accent)}
+.theme-kwak .hero-text::after{content:"";display:block;margin-top:1.3rem;height:6px;width:160px;background:linear-gradient(90deg,var(--accent) 0 60%,var(--accent2) 60%)}
+.theme-kwak h1{font-size:clamp(1.6rem,3.6vw,2.8rem);line-height:1.12}
+
+/* Arc International или Bormioli Rocco */
+.theme-othmar{--bg:#f6f2ea;--ink:#2a2016;--muted:#6a5a48;--accent:#7a4a1e;--accent2:#c9a043;--panel:#fffaf2;--line:rgba(122,74,30,.18);--font-head:"Ledger",serif;--font-body:"Golos Text",sans-serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#2a2016;--mark-bg:#7a4a1e26;--mark-ink:inherit;--yr-ink:#7a4a1e;--bar-bg:#2a2016;--photo-bg:linear-gradient(180deg,#fbeec8,#f6f2ea)}
+.theme-othmar{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2770%27 height=%2770%27%3E%3Cpath d=%27M20 50 q10-30 30-30 q-4 24-30 30z%27 fill=%27#7a4a1e%27 fill-opacity=%27.08%27/%3E%3C/svg%3E")}
+.theme-othmar .hero-text{border-top:3px double var(--accent);border-bottom:3px double var(--accent);padding:1.6rem 0}
+.theme-othmar .photo{border-radius:50% 50% 12px 12px/34% 34% 12px 12px;border:3px solid var(--accent)}
+.theme-othmar .keyfacts li{text-align:center;border-top:3px double var(--accent);border-bottom:3px double var(--accent);border-radius:0}
+
+/* Фарфоровый завод «Богуцице» */
+.theme-bogucice{--bg:#f6f8fc;--ink:#122a5a;--muted:#4a5a80;--accent:#1f47b5;--accent2:#6f9be0;--panel:#fff;--line:rgba(31,71,181,.16);--font-head:"Cormorant Garamond",serif;--font-body:"Noto Serif",serif;--fs:19px;--head-weight:700;--radius:10px;--stroke:#122a5a;--mark-bg:#1f47b526;--mark-ink:inherit;--yr-ink:#1f47b5;--bar-bg:#122a5a;--photo-bg:radial-gradient(circle,#fff 46%,#dde6f8 47% 52%,#fff 53% 56%,#1f47b5 57% 58%,#fff 59%)}
+.theme-bogucice{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2780%27 height=%2724%27%3E%3Cpath d=%27M0 12 Q20 0 40 12 T80 12%27 fill=%27none%27 stroke=%27#1f47b5%27 stroke-opacity=%27.12%27 stroke-width=%272%27/%3E%3C/svg%3E")}
+.theme-bogucice .hero{border:1px solid var(--accent);outline:5px double #1f47b555;outline-offset:6px;padding:clamp(1.4rem,4vw,2.6rem)}@media (max-width:560px){.theme-bogucice .hero{outline-offset:3px;padding:1.2rem 1rem}}
+.theme-bogucice .photo{aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 2px var(--accent),0 0 0 9px var(--panel),0 0 0 10px var(--accent)}
+.theme-bogucice .keyfacts li{text-align:center;border-top:3px double var(--accent);border-bottom:3px double var(--accent);border-radius:0}
+.theme-bogucice h1{font-style:italic}
+.theme-bogucice .hero-text::after{content:"";display:block;margin-top:1.3rem;height:12px;width:240px;background:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724%27 height=%2712%27%3E%3Cpath d=%27M0 6 Q6 0 12 6 T24 6%27 fill=%27none%27 stroke=%27#1f47b5%27 stroke-width=%272.4%27/%3E%3C/svg%3E") repeat-x}
+
+/* Keramik Studio, Тупа */
+.theme-keramikstudio{--bg:#efe8da;--ink:#2a1d10;--muted:#6a5a44;--accent:#6a3a14;--accent2:#3f6b3a;--panel:#fbf6ec;--line:rgba(106,58,20,.2);--font-head:"Kelly Slab",serif;--font-body:"Piazzolla",serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#2a1d10;--mark-bg:#6a3a1426;--mark-ink:inherit;--yr-ink:#6a3a14;--bar-bg:#2a1d10;--photo-bg:linear-gradient(180deg,#dfe8d0,#c4b898)}
+.theme-keramikstudio{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2770%27 height=%2770%27%3E%3Cpath d=%27M20 50 q10-30 30-30 q-4 24-30 30z%27 fill=%27#6a3a14%27 fill-opacity=%27.08%27/%3E%3C/svg%3E")}
+.theme-keramikstudio .hero-text{border-left:8px solid var(--accent);padding-left:1.4rem}
+.theme-keramikstudio .photo{border:10px solid #fff;box-shadow:0 18px 40px rgba(0,0,0,.25);transform:rotate(-1.4deg)}@media (max-width:560px){.theme-keramikstudio .photo{transform:none}}
+.theme-keramikstudio .keyfacts li{border:1px dashed var(--accent)}
+.theme-keramikstudio .hero-text::after{content:"";display:block;margin-top:1.3rem;height:14px;width:240px;background:linear-gradient(135deg,var(--accent) 25%,transparent 25%) -7px 0/14px 14px,linear-gradient(225deg,var(--accent) 25%,transparent 25%) -7px 0/14px 14px}
+
+/* Figgjo, Норвегия */
+.theme-figgjo{--bg:#eef3f8;--ink:#0d2240;--muted:#4a5a78;--accent:#c8102e;--accent2:#0d3a7a;--panel:#fff;--line:rgba(13,34,64,.14);--font-head:"Jura",sans-serif;--font-body:"Jura",sans-serif;--fs:18px;--head-weight:700;--radius:10px;--stroke:#0d2240;--mark-bg:#c8102e26;--mark-ink:inherit;--yr-ink:#c8102e;--bar-bg:#0d2240;--photo-bg:linear-gradient(90deg,transparent 0 38%,#0d3a7a 38% 46%,transparent 46%),linear-gradient(0deg,transparent 0 42%,#0d3a7a 42% 54%,transparent 54%),#eef3f8}
+.theme-figgjo{background-image:linear-gradient(#0d22400d 1px,transparent 1px),linear-gradient(90deg,#0d22400d 1px,transparent 1px);background-size:28px 28px}
+.theme-figgjo .photo{border:1px solid var(--accent)}
+.theme-figgjo .keyfacts li{border-left:4px solid var(--accent)}
+.theme-figgjo h1{text-transform:uppercase;letter-spacing:.05em;font-size:clamp(2rem,4.8vw,3.8rem)}
+.theme-figgjo .hero-text::after{content:"";display:block;margin-top:1.3rem;height:6px;width:160px;background:linear-gradient(90deg,var(--accent) 0 60%,var(--accent2) 60%)}
+
+/* Сувенир Барбадоса · L.E.A. */
+.theme-lea{--bg:#fff8e8;--ink:#0a2050;--muted:#4a5a7a;--accent:#00267f;--accent2:#ffc726;--panel:#fff;--line:rgba(0,38,127,.16);--font-head:"Pacifico",cursive;--font-body:"Nunito",sans-serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#0a2050;--mark-bg:#00267f26;--mark-ink:inherit;--yr-ink:#00267f;--bar-bg:#00267f;--photo-bg:linear-gradient(90deg,#00267f 0 33%,#ffc726 33% 66%,#00267f 66%)}
+.theme-lea{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2780%27 height=%2724%27%3E%3Cpath d=%27M0 12 Q20 0 40 12 T80 12%27 fill=%27none%27 stroke=%27#00267f%27 stroke-opacity=%27.12%27 stroke-width=%272%27/%3E%3C/svg%3E")}
+.theme-lea .hero{background:#00267f;color:#fff;padding:clamp(1.6rem,4vw,3rem);border-radius:calc(var(--radius) + 6px);overflow:hidden}.theme-lea .hero .kicker,.theme-lea .hero .tags span{color:#ffc726;border-color:#ffc726}.theme-lea .hero .sub{color:#fff;opacity:.82}@media (max-width:560px){.theme-lea .hero{padding:1.3rem 1.1rem 1.6rem}}
+.theme-lea .photo{border-radius:28px;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.theme-lea .keyfacts li{border:1px solid var(--line);border-radius:999px 999px 18px 18px;text-align:center;padding-top:1.5rem}
+.theme-lea .hero-text::after{content:"";display:block;margin-top:1.3rem;height:12px;width:240px;background:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724%27 height=%2712%27%3E%3Cpath d=%27M0 6 Q6 0 12 6 T24 6%27 fill=%27none%27 stroke=%27#00267f%27 stroke-width=%272.4%27/%3E%3C/svg%3E") repeat-x}
+
+/* Сувенир «Gruss aus…» */
+.theme-gruss{--bg:#f6eedc;--ink:#3a2416;--muted:#7a6450;--accent:#b0506a;--accent2:#6a8a5a;--panel:#fffaf0;--line:rgba(176,80,106,.18);--font-head:"Ruslan Display",serif;--font-body:"Old Standard TT",serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#3a2416;--mark-bg:#b0506a26;--mark-ink:inherit;--yr-ink:#b0506a;--bar-bg:#3a2416;--photo-bg:radial-gradient(circle at 50% 40%,#fffaf0,#efdcc0)}
+.theme-gruss{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.theme-gruss .hero{border:1px solid var(--accent);outline:5px double #b0506a55;outline-offset:6px;padding:clamp(1.4rem,4vw,2.6rem)}@media (max-width:560px){.theme-gruss .hero{outline-offset:3px;padding:1.2rem 1rem}}
+.theme-gruss .photo{border-radius:50%/44%;border:2px solid var(--accent);box-shadow:0 0 0 8px var(--panel),0 0 0 9px var(--accent)}
+.theme-gruss .keyfacts li{border:2px solid var(--accent);box-shadow:inset 0 0 0 4px var(--panel),inset 0 0 0 5px var(--accent)}
+.theme-gruss .hero-text::after{content:"★ ★ ★";display:block;margin-top:1rem;color:var(--accent);letter-spacing:.4em;font-size:.9rem}
+
+/* Yamasen — Gold Collection */
+.theme-yamasen{--bg:#0e0c0a;--ink:#f2e8d0;--muted:#bfae8a;--accent:#d4af37;--accent2:#a8321e;--panel:#181410;--line:rgba(212,175,55,.28);--font-head:"Cormorant SC",serif;--font-body:"Spectral",serif;--fs:19px;--head-weight:700;--radius:10px;--stroke:#f6e2a8;--mark-bg:#d4af3726;--mark-ink:#fff;--yr-ink:#d4af37;--bar-bg:#070605;--photo-bg:repeating-linear-gradient(90deg,#1a160f 0 18px,#2a2214 18px 20px)}
+.theme-yamasen{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2760%27 height=%2760%27%3E%3Cpath d=%27M30 22 l2.4 5 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8z%27 fill=%27#d4af37%27 fill-opacity=%27.12%27/%3E%3C/svg%3E")}
+.theme-yamasen .hero{border:1px solid var(--accent);outline:5px double #d4af3755;outline-offset:6px;padding:clamp(1.4rem,4vw,2.6rem)}@media (max-width:560px){.theme-yamasen .hero{outline-offset:3px;padding:1.2rem 1rem}}
+.theme-yamasen .photo{border:1px solid var(--accent);outline:1px solid var(--accent);outline-offset:-10px}
+.theme-yamasen .keyfacts li{border:2px solid var(--accent);box-shadow:inset 0 0 0 4px var(--panel),inset 0 0 0 5px var(--accent)}
+.theme-yamasen h1{background:linear-gradient(100deg,#d4af37,#a8321e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.theme-yamasen .hero-text::after{content:"◆";display:block;margin-top:1.1rem;color:var(--accent);letter-spacing:.6em;font-size:.8rem;border-top:1px solid var(--accent);padding-top:.5rem;width:220px}
+
+/* Обливная керамика СССР */
+.theme-oblivnaya{--bg:#f3e8d4;--ink:#2a1808;--muted:#6a5038;--accent:#9a5420;--accent2:#3a6a3a;--panel:#fffaf0;--line:rgba(154,84,32,.2);--font-head:"Neucha",cursive;--font-body:"PT Serif",serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#2a1808;--mark-bg:#9a542026;--mark-ink:inherit;--yr-ink:#9a5420;--bar-bg:#5a2e0e;--photo-bg:radial-gradient(circle at 50% 40%,#f6dfb0,#b07a3a)}
+.theme-oblivnaya{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.theme-oblivnaya .hero-text{border-top:3px double var(--accent);border-bottom:3px double var(--accent);padding:1.6rem 0}
+.theme-oblivnaya .photo{border-radius:50% 50% 12px 12px/34% 34% 12px 12px;border:3px solid var(--accent)}
+.theme-oblivnaya .keyfacts li{background:var(--accent);color:#fff;--k-ink:#fff}.theme-oblivnaya .keyfacts li .k{opacity:.8}
+.theme-oblivnaya .hero-text::after{content:"";display:block;margin-top:1.3rem;height:14px;width:240px;background:linear-gradient(135deg,var(--accent) 25%,transparent 25%) -7px 0/14px 14px,linear-gradient(225deg,var(--accent) 25%,transparent 25%) -7px 0/14px 14px}
+
+/* Московский завод «Изолятор» */
+.theme-izolyator{--bg:#1e1108;--ink:#f4e2c4;--muted:#cbae86;--accent:#e0a040;--accent2:#c8321e;--panel:#291809;--line:rgba(224,160,64,.26);--font-head:"Stalinist One",sans-serif;--font-body:"PT Serif",serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#f6d29a;--mark-bg:#e0a04026;--mark-ink:#fff;--yr-ink:#e0a040;--bar-bg:#120a04;--photo-bg:radial-gradient(circle at 50% 40%,#7a4a1a,#120a04 80%)}
+.theme-izolyator{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2760%27 height=%2760%27%3E%3Cpath d=%27M30 22 l2.4 5 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8z%27 fill=%27#e0a040%27 fill-opacity=%27.12%27/%3E%3C/svg%3E")}
+.theme-izolyator .hero{border:1px solid var(--accent);outline:5px double #e0a04055;outline-offset:6px;padding:clamp(1.4rem,4vw,2.6rem)}@media (max-width:560px){.theme-izolyator .hero{outline-offset:3px;padding:1.2rem 1rem}}
+.theme-izolyator .photo{border-radius:50% 50% 12px 12px/34% 34% 12px 12px;border:3px solid var(--accent)}
+.theme-izolyator .keyfacts li{border:2px solid var(--accent);box-shadow:inset 0 0 0 4px var(--panel),inset 0 0 0 5px var(--accent)}
+.theme-izolyator h1{background:linear-gradient(100deg,#e0a040,#c8321e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.theme-izolyator .hero-text::after{content:"★ ★ ★";display:block;margin-top:1rem;color:var(--accent);letter-spacing:.4em;font-size:.9rem}
+.theme-izolyator h1{font-size:clamp(1.6rem,3.8vw,2.9rem);line-height:1.15}
+
+/* Потешная керамика СНГ */
+.theme-poteshnaya{--bg:#fbf1de;--ink:#2a1a0c;--muted:#6a5440;--accent:#c8501e;--accent2:#2a7a5a;--panel:#fff;--line:rgba(200,80,30,.2);--font-head:"Underdog",cursive;--font-body:"Rubik",sans-serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#2a1a0c;--mark-bg:#c8501e26;--mark-ink:inherit;--yr-ink:#c8501e;--bar-bg:#2a1a0c;--photo-bg:repeating-linear-gradient(45deg,#f6e2bc 0 14px,#fbf1de 14px 28px)}
+.theme-poteshnaya{background-image:repeating-linear-gradient(45deg,#c8501e12 0 2px,transparent 2px 14px)}
+.theme-poteshnaya .photo{border:10px solid #fff;box-shadow:0 18px 40px rgba(0,0,0,.25);transform:rotate(-1.4deg)}@media (max-width:560px){.theme-poteshnaya .photo{transform:none}}
+.theme-poteshnaya .keyfacts li{border:2px solid var(--ink);box-shadow:6px 6px 0 var(--accent)}
+.theme-poteshnaya h1{color:var(--accent)}
+.theme-poteshnaya .hero-text::after{content:"";display:block;margin-top:1.3rem;height:12px;width:220px;background:radial-gradient(circle at 6px 6px,var(--accent) 3.5px,transparent 4px) 0 0/22px 12px}
+.theme-poteshnaya h1{font-size:clamp(2rem,5vw,3.8rem)}
+
+/* VEB Porzellanfiguren Lippelsdorf */
+.theme-lippelsdorf{--bg:#f4f6ee;--ink:#1f2a18;--muted:#566048;--accent:#3f6b2a;--accent2:#c9c0a8;--panel:#fff;--line:rgba(63,107,42,.18);--font-head:"Philosopher",sans-serif;--font-body:"Alegreya",serif;--fs:18px;--head-weight:700;--radius:10px;--stroke:#1f2a18;--mark-bg:#3f6b2a26;--mark-ink:inherit;--yr-ink:#3f6b2a;--bar-bg:#1f2a18;--photo-bg:radial-gradient(circle at 50% 45%,#dfead2,#8fae7a 85%)}
+.theme-lippelsdorf{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2770%27 height=%2770%27%3E%3Cpath d=%27M20 50 q10-30 30-30 q-4 24-30 30z%27 fill=%27#3f6b2a%27 fill-opacity=%27.08%27/%3E%3C/svg%3E")}
+.theme-lippelsdorf .hero::before{content:"";position:absolute;left:0;right:0;top:-.6rem;height:6px;background:linear-gradient(90deg,var(--accent) 0 33%,var(--accent2) 33% 66%,var(--accent) 66%)}
+.theme-lippelsdorf .photo{border-radius:28px;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.theme-lippelsdorf .keyfacts li{border-top:4px solid var(--accent)}
+.theme-lippelsdorf h1{font-style:italic}
+
+/* Воронежский завод фаянсовых изделий */
+.theme-voronezh{--bg:#f6ecd6;--ink:#2a1c08;--muted:#6a5634;--accent:#b8862e;--accent2:#5a3a8a;--panel:#fffaf0;--line:rgba(184,134,46,.22);--font-head:"Yeseva One",serif;--font-body:"Literata",serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#2a1c08;--mark-bg:#b8862e26;--mark-ink:inherit;--yr-ink:#b8862e;--bar-bg:#3a2606;--photo-bg:radial-gradient(circle at 50% 40%,#fff4d8,#e0b868)}
+.theme-voronezh{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2728%27 height=%2748%27%3E%3Cpath d=%27M14 0 L28 8 V24 L14 32 L0 24 V8 Z M14 32 V48%27 fill=%27none%27 stroke=%27#b8862e%27 stroke-opacity=%27.13%27 stroke-width=%271.4%27/%3E%3C/svg%3E")}
+.theme-voronezh .hero{background:#7a4e10;color:#fff;padding:clamp(1.6rem,4vw,3rem);border-radius:calc(var(--radius) + 6px);overflow:hidden}.theme-voronezh .hero .kicker,.theme-voronezh .hero .tags span{color:#ffe2a0;border-color:#ffe2a0}.theme-voronezh .hero .sub{color:#fff;opacity:.82}@media (max-width:560px){.theme-voronezh .hero{padding:1.3rem 1.1rem 1.6rem}}
+.theme-voronezh .photo{border-radius:50% 50% 12px 12px/34% 34% 12px 12px;border:3px solid var(--accent)}
+.theme-voronezh .keyfacts li{text-align:center;border-top:3px double var(--accent);border-bottom:3px double var(--accent);border-radius:0}
+.theme-voronezh .hero-text::after{content:"◆";display:block;margin-top:1.1rem;color:var(--accent);letter-spacing:.6em;font-size:.8rem;border-top:1px solid var(--accent);padding-top:.5rem;width:220px}
+
+/* Полонский фарфоровый завод */
+.theme-polonne{--bg:#f8f6f0;--ink:#142a2a;--muted:#4a6060;--accent:#2a8a6a;--accent2:#c9a043;--panel:#fff;--line:rgba(42,138,106,.18);--font-head:"Forum",serif;--font-body:"Ysabeau",sans-serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#142a2a;--mark-bg:#2a8a6a26;--mark-ink:inherit;--yr-ink:#2a8a6a;--bar-bg:#142a2a;--photo-bg:radial-gradient(circle,#fff 52%,#e6f0ea 53% 60%,#fff 61%)}
+.theme-polonne{background-image:repeating-linear-gradient(0deg,#2a8a6a10 0 16px,transparent 16px 32px),repeating-linear-gradient(90deg,#2a8a6a10 0 16px,transparent 16px 32px)}
+.theme-polonne .photo{aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 2px var(--accent),0 0 0 9px var(--panel),0 0 0 10px var(--accent)}
+.theme-polonne .keyfacts li{border:1px solid var(--line)}
+.theme-polonne .hero-text::after{content:"";display:block;margin-top:1.3rem;height:12px;width:220px;background:radial-gradient(circle at 6px 6px,var(--accent) 3.5px,transparent 4px) 0 0/22px 12px}
+
+/* Дулёвский фарфоровый завод */
+.theme-dulevo{--bg:#fbf7ee;--ink:#14214a;--muted:#4a5478;--accent:#1f3fa8;--accent2:#d4a843;--panel:#fff;--line:rgba(31,63,168,.16);--font-head:"Oranienbaum",serif;--font-body:"EB Garamond",serif;--fs:19px;--head-weight:400;--radius:10px;--stroke:#14214a;--mark-bg:#1f3fa826;--mark-ink:inherit;--yr-ink:#1f3fa8;--bar-bg:#14214a;--photo-bg:radial-gradient(circle,#fff 48%,#f2d98a 49% 52%,#fff 53% 58%,#1f3fa8 59% 61%,#fff 62%)}
+.theme-dulevo{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2760%27 height=%2760%27%3E%3Cpath d=%27M30 22 l2.4 5 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8z%27 fill=%27#1f3fa8%27 fill-opacity=%27.12%27/%3E%3C/svg%3E")}
+.theme-dulevo .hero{background:#14214a;color:#fff;padding:clamp(1.6rem,4vw,3rem);border-radius:calc(var(--radius) + 6px);overflow:hidden}.theme-dulevo .hero .kicker,.theme-dulevo .hero .tags span{color:#f2d98a;border-color:#f2d98a}.theme-dulevo .hero .sub{color:#fff;opacity:.82}@media (max-width:560px){.theme-dulevo .hero{padding:1.3rem 1.1rem 1.6rem}}
+.theme-dulevo .photo{aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 2px var(--accent),0 0 0 9px var(--panel),0 0 0 10px var(--accent)}
+.theme-dulevo .keyfacts li{border:2px solid var(--accent);box-shadow:inset 0 0 0 4px var(--panel),inset 0 0 0 5px var(--accent)}
+.theme-dulevo .hero-text::after{content:"★ ★ ★";display:block;margin-top:1rem;color:var(--accent);letter-spacing:.4em;font-size:.9rem}
+
+/* Белорусская ремесленная керамика */
+.theme-molochenie{--bg:#2a1810;--ink:#f2e0c8;--muted:#c8ac8c;--accent:#d07a4a;--accent2:#e8c88a;--panel:#341f14;--line:rgba(208,122,74,.25);--font-head:"Kurale",serif;--font-body:"Ysabeau",sans-serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#f4d0b0;--mark-bg:#d07a4a26;--mark-ink:#fff;--yr-ink:#d07a4a;--bar-bg:#170d08;--photo-bg:radial-gradient(circle at 50% 40%,#6a3a20,#170d08 80%)}
+.theme-molochenie{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.theme-molochenie .photo{border-radius:50% 50% 12px 12px/34% 34% 12px 12px;border:3px solid var(--accent)}
+.theme-molochenie .keyfacts li{border:1px dashed var(--accent)}
+.theme-molochenie .hero-text::after{content:"";display:block;margin-top:1.3rem;height:14px;width:240px;background:linear-gradient(135deg,var(--accent) 25%,transparent 25%) -7px 0/14px 14px,linear-gradient(225deg,var(--accent) 25%,transparent 25%) -7px 0/14px 14px}
+
+/* Мастер-керамист А. А. Иванов */
+.theme-ivanov{--bg:#f4ecdc;--ink:#2a1a0e;--muted:#6a5640;--accent:#8a3a1a;--accent2:#b8892b;--panel:#fffaf0;--line:rgba(138,58,26,.2);--font-head:"Marck Script",cursive;--font-body:"Piazzolla",serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#2a1a0e;--mark-bg:#8a3a1a26;--mark-ink:inherit;--yr-ink:#8a3a1a;--bar-bg:#2a1a0e;--photo-bg:linear-gradient(180deg,#f8eedc,#dcc49a)}
+.theme-ivanov{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.theme-ivanov .hero-text{border-left:8px solid var(--accent);padding-left:1.4rem}
+.theme-ivanov .photo{border-radius:50%/44%;border:2px solid var(--accent);box-shadow:0 0 0 8px var(--panel),0 0 0 9px var(--accent)}
+.theme-ivanov .keyfacts li{text-align:center;border-top:3px double var(--accent);border-bottom:3px double var(--accent);border-radius:0}
+.theme-ivanov .hero-text::after{content:"◆";display:block;margin-top:1.1rem;color:var(--accent);letter-spacing:.6em;font-size:.8rem;border-top:1px solid var(--accent);padding-top:.5rem;width:220px}
+.theme-ivanov h1{font-size:clamp(2.6rem,6vw,4.6rem)}
+
+/* Экспортный сувенир СССР */
+.theme-exportmini{--bg:#fbf8f0;--ink:#2a0d10;--muted:#6a4a4a;--accent:#c8102e;--accent2:#d4a843;--panel:#fff;--line:rgba(200,16,46,.16);--font-head:"Days One",sans-serif;--font-body:"Golos Text",sans-serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#2a0d10;--mark-bg:#c8102e26;--mark-ink:inherit;--yr-ink:#c8102e;--bar-bg:#2a0d10;--photo-bg:radial-gradient(circle at 50% 45%,#fff 0 36%,#f6e8c4 37% 40%,#fff 41%)}
+.theme-exportmini{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2760%27 height=%2760%27%3E%3Cpath d=%27M30 22 l2.4 5 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8z%27 fill=%27#c8102e%27 fill-opacity=%27.12%27/%3E%3C/svg%3E")}
+.theme-exportmini .hero{background:#c8102e;color:#fff;padding:clamp(1.6rem,4vw,3rem);border-radius:calc(var(--radius) + 6px);overflow:hidden}.theme-exportmini .hero .kicker,.theme-exportmini .hero .tags span{color:#ffe08a;border-color:#ffe08a}.theme-exportmini .hero .sub{color:#fff;opacity:.82}@media (max-width:560px){.theme-exportmini .hero{padding:1.3rem 1.1rem 1.6rem}}
+.theme-exportmini .photo{border-radius:28px;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.theme-exportmini .keyfacts li{background:var(--accent);color:#fff;--k-ink:#fff}.theme-exportmini .keyfacts li .k{opacity:.8}
+.theme-exportmini h1{text-transform:uppercase;letter-spacing:.05em;font-size:clamp(2rem,4.8vw,3.8rem)}
+.theme-exportmini .hero-text::after{content:"★ ★ ★";display:block;margin-top:1rem;color:var(--accent);letter-spacing:.4em;font-size:.9rem}
+
+/* Атрибутика ФК «Барселона» */
+.theme-fcb{--bg:#0c1430;--ink:#f2f4fb;--muted:#a8b0cc;--accent:#edbb00;--accent2:#a50044;--panel:#141e44;--line:rgba(237,187,0,.26);--font-head:"Dela Gothic One",sans-serif;--font-body:"Onest",sans-serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#ffe68a;--mark-bg:#edbb0026;--mark-ink:#fff;--yr-ink:#edbb00;--bar-bg:#070b1e;--photo-bg:repeating-linear-gradient(90deg,#004d98 0 36px,#a50044 36px 72px)}
+.theme-fcb{background-image:linear-gradient(#f2f4fb0d 1px,transparent 1px),linear-gradient(90deg,#f2f4fb0d 1px,transparent 1px);background-size:28px 28px}
+.theme-fcb .photo{clip-path:polygon(50% 0,100% 16%,100% 84%,50% 100%,0 84%,0 16%)}
+.theme-fcb .keyfacts li{border:2px solid var(--ink);box-shadow:6px 6px 0 var(--accent)}
+.theme-fcb h1{text-transform:uppercase;letter-spacing:.05em;font-size:clamp(2rem,4.8vw,3.8rem)}
+.theme-fcb .hero-text::after{content:"";display:block;margin-top:1.3rem;height:6px;width:160px;background:linear-gradient(90deg,var(--accent) 0 60%,var(--accent2) 60%)}
+.theme-fcb h1{font-size:clamp(1.7rem,4.2vw,3.2rem)}
+
+/* Фанатское стекло */
+.theme-fanglass{--bg:#0f1a12;--ink:#eef6ee;--muted:#a8bca8;--accent:#ffd23f;--accent2:#39b54a;--panel:#162418;--line:rgba(255,210,63,.24);--font-head:"Rubik",sans-serif;--font-body:"Rubik",sans-serif;--fs:18px;--head-weight:900;--radius:10px;--stroke:#eef6ee;--mark-bg:#ffd23f26;--mark-ink:#fff;--yr-ink:#ffd23f;--bar-bg:#070d08;--photo-bg:radial-gradient(circle at 50% 50%,transparent 30%,rgba(255,255,255,.35) 30.4% 31%,transparent 31.4%),linear-gradient(90deg,#1f6a2d 0 50%,#1a5c27 50%)}
+.theme-fanglass{background-image:linear-gradient(#eef6ee0d 1px,transparent 1px),linear-gradient(90deg,#eef6ee0d 1px,transparent 1px);background-size:28px 28px}
+.theme-fanglass .photo{border:10px solid #fff;box-shadow:0 18px 40px rgba(0,0,0,.25);transform:rotate(-1.4deg)}@media (max-width:560px){.theme-fanglass .photo{transform:none}}
+.theme-fanglass .keyfacts li{background:var(--accent);color:#fff;--k-ink:#fff}.theme-fanglass .keyfacts li .k{opacity:.8}
+.theme-fanglass h1{text-transform:uppercase;letter-spacing:.05em;font-size:clamp(2rem,4.8vw,3.8rem)}
+.theme-fanglass .hero-text::after{content:"";display:block;margin-top:1.3rem;height:6px;width:160px;background:linear-gradient(90deg,var(--accent) 0 60%,var(--accent2) 60%)}
+.theme-fanglass h1{font-size:clamp(1.7rem,4.2vw,3.3rem)}
+
+/* Подарочное стекло */
+.theme-podarok{--bg:#f2f4f6;--ink:#141a22;--muted:#55606e;--accent:#b3121b;--accent2:#1d4a8a;--panel:#fff;--line:rgba(20,26,34,.12);--font-head:"Alumni Sans",sans-serif;--font-body:"Sofia Sans",sans-serif;--fs:18px;--head-weight:700;--radius:10px;--stroke:#141a22;--mark-bg:#b3121b26;--mark-ink:inherit;--yr-ink:#b3121b;--bar-bg:#141a22;--photo-bg:repeating-linear-gradient(0deg,#e8ebef 0 9px,#f2f4f6 9px 10px)}
+.theme-podarok{background-image:linear-gradient(#141a220d 1px,transparent 1px),linear-gradient(90deg,#141a220d 1px,transparent 1px);background-size:28px 28px}
+.theme-podarok .hero-text{border-left:8px solid var(--accent);padding-left:1.4rem}
+.theme-podarok .photo{border:1px solid var(--accent)}
+.theme-podarok .keyfacts li{border-left:4px solid var(--accent)}
+.theme-podarok h1{text-transform:uppercase;letter-spacing:.05em;font-size:clamp(2rem,4.8vw,3.8rem)}
+.theme-podarok .hero-text::after{content:"";display:block;margin-top:1.3rem;height:6px;width:160px;background:linear-gradient(90deg,var(--accent) 0 60%,var(--accent2) 60%)}
+.theme-podarok h1{font-size:clamp(2.2rem,5.4vw,4.2rem);line-height:1}
+
+/* ENS Ltd., КНР */
+.theme-ens{--bg:#f4f7fb;--ink:#0d1a34;--muted:#4a5a78;--accent:#d4121b;--accent2:#1f6fd0;--panel:#fff;--line:rgba(13,26,52,.12);--font-head:"Tektur",sans-serif;--font-body:"Inter",sans-serif;--fs:18px;--head-weight:700;--radius:10px;--stroke:#0d1a34;--mark-bg:#d4121b26;--mark-ink:inherit;--yr-ink:#d4121b;--bar-bg:#0d1a34;--photo-bg:radial-gradient(circle at 50% 50%,#fff 0 26%,#e8eef8 27% 32%,#fff 33%)}
+.theme-ens{background-image:radial-gradient(#0d1a3414 1.2px,transparent 1.6px);background-size:16px 16px}
+.theme-ens .hero{background:#0d1a34;color:#fff;padding:clamp(1.6rem,4vw,3rem);border-radius:calc(var(--radius) + 6px);overflow:hidden}.theme-ens .hero .kicker,.theme-ens .hero .tags span{color:#ffd23f;border-color:#ffd23f}.theme-ens .hero .sub{color:#fff;opacity:.82}@media (max-width:560px){.theme-ens .hero{padding:1.3rem 1.1rem 1.6rem}}
+.theme-ens .photo{border-radius:28px;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.theme-ens .keyfacts li{border-top:4px solid var(--accent)}
+.theme-ens h1{text-transform:uppercase;letter-spacing:.05em;font-size:clamp(2rem,4.8vw,3.8rem)}
+.theme-ens .hero-text::after{content:"★ ★ ★";display:block;margin-top:1rem;color:var(--accent);letter-spacing:.4em;font-size:.9rem}
+
+/* Sitzendorfer Porzellanmanufaktur */
+.theme-sitzendorf{--bg:#eef2ea;--ink:#1f2a20;--muted:#566458;--accent:#5a7a5a;--accent2:#b8892b;--panel:#f8faf6;--line:rgba(90,122,90,.2);--font-head:"Alice",serif;--font-body:"Cormorant Garamond",serif;--fs:19.5px;--head-weight:400;--radius:10px;--stroke:#1f2a20;--mark-bg:#5a7a5a26;--mark-ink:inherit;--yr-ink:#5a7a5a;--bar-bg:#1f2a20;--photo-bg:radial-gradient(circle at 50% 40%,#fbfdf8,#cfdccb)}
+.theme-sitzendorf{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2770%27 height=%2770%27%3E%3Cpath d=%27M20 50 q10-30 30-30 q-4 24-30 30z%27 fill=%27#5a7a5a%27 fill-opacity=%27.08%27/%3E%3C/svg%3E")}
+.theme-sitzendorf .hero{border:1px solid var(--accent);outline:5px double #5a7a5a55;outline-offset:6px;padding:clamp(1.4rem,4vw,2.6rem)}@media (max-width:560px){.theme-sitzendorf .hero{outline-offset:3px;padding:1.2rem 1rem}}
+.theme-sitzendorf .photo{border-radius:50% 50% 12px 12px/34% 34% 12px 12px;border:3px solid var(--accent)}
+.theme-sitzendorf .keyfacts li{text-align:center;border-top:3px double var(--accent);border-bottom:3px double var(--accent);border-radius:0}
+.theme-sitzendorf h1{font-style:italic}
+.theme-sitzendorf .hero-text::after{content:"◆";display:block;margin-top:1.1rem;color:var(--accent);letter-spacing:.6em;font-size:.8rem;border-top:1px solid var(--accent);padding-top:.5rem;width:220px}
+
+/* Западногерманская ручная роспись */
+.theme-jagd{--bg:#1a1d14;--ink:#eee8d6;--muted:#b4ae98;--accent:#c9a043;--accent2:#7a2a1a;--panel:#22261a;--line:rgba(201,160,67,.25);--font-head:"Playfair Display",serif;--font-body:"Lora",serif;--fs:18.5px;--head-weight:700;--radius:10px;--stroke:#f2e2b0;--mark-bg:#c9a04326;--mark-ink:#fff;--yr-ink:#c9a043;--bar-bg:#0e100a;--photo-bg:radial-gradient(circle at 50% 40%,#3a4228,#0e100a 80%)}
+.theme-jagd{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2770%27 height=%2770%27%3E%3Cpath d=%27M20 50 q10-30 30-30 q-4 24-30 30z%27 fill=%27#c9a043%27 fill-opacity=%27.08%27/%3E%3C/svg%3E")}
+.theme-jagd .photo{border-radius:50%/44%;border:2px solid var(--accent);box-shadow:0 0 0 8px var(--panel),0 0 0 9px var(--accent)}
+.theme-jagd .keyfacts li{border:1px solid var(--line)}
+.theme-jagd h1{font-style:italic}
+
+/* Польская частная мастерская */
+.theme-polcraft{--bg:#fff4f0;--ink:#2a1414;--muted:#6a4a4a;--accent:#dc143c;--accent2:#2a6fb0;--panel:#fff;--line:rgba(220,20,60,.16);--font-head:"Comfortaa",sans-serif;--font-body:"Nunito",sans-serif;--fs:18px;--head-weight:700;--radius:10px;--stroke:#2a1414;--mark-bg:#dc143c26;--mark-ink:inherit;--yr-ink:#dc143c;--bar-bg:#2a1414;--photo-bg:linear-gradient(180deg,#fff 0 50%,#ffd6dc 50%)}
+.theme-polcraft{background-image:radial-gradient(#2a141414 1.2px,transparent 1.6px);background-size:16px 16px}
+.theme-polcraft .photo{border-radius:28px;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.theme-polcraft .keyfacts li{border:1px solid var(--line);border-radius:999px 999px 18px 18px;text-align:center;padding-top:1.5rem}
+.theme-polcraft h1{color:var(--accent)}
+.theme-polcraft .hero-text::after{content:"";display:block;margin-top:1.3rem;height:12px;width:220px;background:radial-gradient(circle at 6px 6px,var(--accent) 3.5px,transparent 4px) 0 0/22px 12px}
+
+/* Nuutajärvi — Arabia */
+.theme-nuutajarvi{--bg:#f4f7f8;--ink:#102030;--muted:#4a5a6a;--accent:#2a6a9a;--accent2:#a8c8d8;--panel:#fff;--line:rgba(16,32,48,.1);--font-head:"Poiret One",sans-serif;--font-body:"Jost",sans-serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#102030;--mark-bg:#2a6a9a26;--mark-ink:inherit;--yr-ink:#2a6a9a;--bar-bg:#102030;--photo-bg:radial-gradient(circle at 50% 50%,#fff 0 24%,#e4eff4 25% 40%,#fff 41% 52%,#d4e6ee 53%)}
+.theme-nuutajarvi .hero-text{border-left:8px solid var(--accent);padding-left:1.4rem}
+.theme-nuutajarvi .photo{border-radius:28px;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.theme-nuutajarvi .keyfacts li{border:1px solid var(--line)}
+.theme-nuutajarvi h1{font-size:clamp(2.6rem,6vw,4.6rem)}
+
+/* Huta Szkła «Hortensja» */
+.theme-hortensja{--bg:#f4f2e6;--ink:#26200e;--muted:#645c44;--accent:#8a6a1a;--accent2:#b3121b;--panel:#fffdf4;--line:rgba(138,106,26,.2);--font-head:"Arsenal",sans-serif;--font-body:"Arsenal",sans-serif;--fs:18px;--head-weight:700;--radius:10px;--stroke:#26200e;--mark-bg:#8a6a1a26;--mark-ink:inherit;--yr-ink:#8a6a1a;--bar-bg:#26200e;--photo-bg:repeating-linear-gradient(90deg,#efe9d2 0 16px,#f8f4e6 16px 32px)}
+.theme-hortensja{background-image:repeating-linear-gradient(0deg,#8a6a1a10 0 16px,transparent 16px 32px),repeating-linear-gradient(90deg,#8a6a1a10 0 16px,transparent 16px 32px)}
+.theme-hortensja .hero-text{border-top:3px double var(--accent);border-bottom:3px double var(--accent);padding:1.6rem 0}
+.theme-hortensja .photo{border-radius:50% 50% 12px 12px/34% 34% 12px 12px;border:3px solid var(--accent)}
+.theme-hortensja .keyfacts li{border-top:4px solid var(--accent)}
+.theme-hortensja h1{text-transform:uppercase;letter-spacing:.05em;font-size:clamp(2rem,4.8vw,3.8rem)}
+.theme-hortensja .hero-text::after{content:"";display:block;margin-top:1.3rem;height:6px;width:160px;background:linear-gradient(90deg,var(--accent) 0 60%,var(--accent2) 60%)}
+
+/* Sklárna Rosice — Sklo Union */
+.theme-rosice{--bg:#f2f4f6;--ink:#141820;--muted:#565e6a;--accent:#1d4a8a;--accent2:#d4121b;--panel:#fff;--line:rgba(20,24,32,.12);--font-head:"Unbounded",sans-serif;--font-body:"IBM Plex Sans",sans-serif;--fs:18px;--head-weight:800;--radius:10px;--stroke:#141820;--mark-bg:#1d4a8a26;--mark-ink:inherit;--yr-ink:#1d4a8a;--bar-bg:#141820;--photo-bg:repeating-linear-gradient(45deg,#e4e8ee 0 2px,transparent 2px 22px),repeating-linear-gradient(-45deg,#e4e8ee 0 2px,transparent 2px 22px),#f2f4f6}
+.theme-rosice{background-image:linear-gradient(#1418200d 1px,transparent 1px),linear-gradient(90deg,#1418200d 1px,transparent 1px);background-size:28px 28px}
+.theme-rosice .photo{clip-path:polygon(50% 0,100% 16%,100% 84%,50% 100%,0 84%,0 16%)}
+.theme-rosice .keyfacts li{border-left:4px solid var(--accent)}
+.theme-rosice .hero-text::after{content:"";display:block;margin-top:1.3rem;height:14px;width:240px;background:linear-gradient(135deg,var(--accent) 25%,transparent 25%) -7px 0/14px 14px,linear-gradient(225deg,var(--accent) 25%,transparent 25%) -7px 0/14px 14px}
+.theme-rosice h1{font-size:clamp(1.8rem,4.4vw,3.4rem)}
+
+/* Huta Szkła «Nadbużanka» */
+.theme-nadbuzanka{--bg:#eef4f2;--ink:#10221e;--muted:#4a605a;--accent:#1a7a6a;--accent2:#c9a043;--panel:#fff;--line:rgba(26,122,106,.18);--font-head:"Sofia Sans Condensed",sans-serif;--font-body:"Sofia Sans",sans-serif;--fs:18px;--head-weight:700;--radius:10px;--stroke:#10221e;--mark-bg:#1a7a6a26;--mark-ink:inherit;--yr-ink:#1a7a6a;--bar-bg:#10221e;--photo-bg:linear-gradient(180deg,#d4ebe6,#eef4f2 60%)}
+.theme-nadbuzanka{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2780%27 height=%2724%27%3E%3Cpath d=%27M0 12 Q20 0 40 12 T80 12%27 fill=%27none%27 stroke=%27#1a7a6a%27 stroke-opacity=%27.12%27 stroke-width=%272%27/%3E%3C/svg%3E")}
+.theme-nadbuzanka .hero{background:#10221e;color:#fff;padding:clamp(1.6rem,4vw,3rem);border-radius:calc(var(--radius) + 6px);overflow:hidden}.theme-nadbuzanka .hero .kicker,.theme-nadbuzanka .hero .tags span{color:#8ad8c8;border-color:#8ad8c8}.theme-nadbuzanka .hero .sub{color:#fff;opacity:.82}@media (max-width:560px){.theme-nadbuzanka .hero{padding:1.3rem 1.1rem 1.6rem}}
+.theme-nadbuzanka .photo{border-radius:28px;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.theme-nadbuzanka .keyfacts li{border:2px solid var(--accent);box-shadow:inset 0 0 0 4px var(--panel),inset 0 0 0 5px var(--accent)}
+.theme-nadbuzanka h1{text-transform:uppercase;letter-spacing:.05em;font-size:clamp(2rem,4.8vw,3.8rem)}
+.theme-nadbuzanka .hero-text::after{content:"";display:block;margin-top:1.3rem;height:12px;width:240px;background:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724%27 height=%2712%27%3E%3Cpath d=%27M0 6 Q6 0 12 6 T24 6%27 fill=%27none%27 stroke=%27#1a7a6a%27 stroke-width=%272.4%27/%3E%3C/svg%3E") repeat-x}
+
+/* VEB Glaswerk Schwepnitz */
+.theme-schwepnitz{--bg:#eceeee;--ink:#1a1e20;--muted:#565e62;--accent:#4a6a7a;--accent2:#b5122f;--panel:#f6f7f7;--line:rgba(26,30,32,.14);--font-head:"Play",sans-serif;--font-body:"Play",sans-serif;--fs:18px;--head-weight:700;--radius:10px;--stroke:#1a1e20;--mark-bg:#4a6a7a26;--mark-ink:inherit;--yr-ink:#4a6a7a;--bar-bg:#1a1e20;--photo-bg:repeating-linear-gradient(90deg,#e0e4e5 0 28px,#d2d7d9 28px 30px)}
+.theme-schwepnitz{background-image:linear-gradient(#1a1e200d 1px,transparent 1px),linear-gradient(90deg,#1a1e200d 1px,transparent 1px);background-size:28px 28px}
+.theme-schwepnitz .hero-text{border-left:8px solid var(--accent);padding-left:1.4rem}
+.theme-schwepnitz .photo{border:1px solid var(--accent)}
+.theme-schwepnitz .keyfacts li{background:var(--accent);color:#fff;--k-ink:#fff}.theme-schwepnitz .keyfacts li .k{opacity:.8}
+.theme-schwepnitz h1{text-transform:uppercase;letter-spacing:.05em;font-size:clamp(2rem,4.8vw,3.8rem)}
+.theme-schwepnitz .hero-text::after{content:"";display:block;margin-top:1.3rem;height:6px;width:160px;background:linear-gradient(90deg,var(--accent) 0 60%,var(--accent2) 60%)}
+
+/* Трактирное стекло Центральной Европы */
+.theme-bierhalle{--bg:#1c1a14;--ink:#ece6d4;--muted:#aea690;--accent:#c9a96a;--accent2:#6a8a7a;--panel:#252219;--line:rgba(201,169,106,.25);--font-head:"Vollkorn SC",serif;--font-body:"Vollkorn",serif;--fs:18px;--head-weight:700;--radius:10px;--stroke:#ece6d4;--mark-bg:#c9a96a26;--mark-ink:#fff;--yr-ink:#c9a96a;--bar-bg:#0e0d0a;--photo-bg:repeating-conic-gradient(#2a271e 0 25%,#1c1a14 0 50%) 0 0/36px 36px}
+.theme-bierhalle{background-image:repeating-linear-gradient(0deg,#c9a96a10 0 16px,transparent 16px 32px),repeating-linear-gradient(90deg,#c9a96a10 0 16px,transparent 16px 32px)}
+.theme-bierhalle .hero{border:1px solid var(--accent);outline:5px double #c9a96a55;outline-offset:6px;padding:clamp(1.4rem,4vw,2.6rem)}@media (max-width:560px){.theme-bierhalle .hero{outline-offset:3px;padding:1.2rem 1rem}}
+.theme-bierhalle .photo{clip-path:polygon(22px 0,calc(100% - 22px) 0,100% 22px,100% calc(100% - 22px),calc(100% - 22px) 100%,22px 100%,0 calc(100% - 22px),0 22px)}
+.theme-bierhalle .keyfacts li{border:2px solid var(--accent);box-shadow:inset 0 0 0 4px var(--panel),inset 0 0 0 5px var(--accent)}
+.theme-bierhalle .hero-text::after{content:"◆";display:block;margin-top:1.1rem;color:var(--accent);letter-spacing:.6em;font-size:.8rem;border-top:1px solid var(--accent);padding-top:.5rem;width:220px}
+
+/* Британская студийная керамика */
+.theme-studio{--bg:#efe9dc;--ink:#2a2418;--muted:#6a6250;--accent:#6a5a2a;--accent2:#3a5a3a;--panel:#f9f6ee;--line:rgba(106,90,42,.18);--font-head:"Ledger",serif;--font-body:"Merriweather",serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#2a2418;--mark-bg:#6a5a2a26;--mark-ink:inherit;--yr-ink:#6a5a2a;--bar-bg:#2a2418;--photo-bg:radial-gradient(circle at 50% 40%,#f9f6ee,#d4c8a8)}
+.theme-studio{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2770%27 height=%2770%27%3E%3Cpath d=%27M20 50 q10-30 30-30 q-4 24-30 30z%27 fill=%27#6a5a2a%27 fill-opacity=%27.08%27/%3E%3C/svg%3E")}
+.theme-studio .hero-text{border-top:3px double var(--accent);border-bottom:3px double var(--accent);padding:1.6rem 0}
+.theme-studio .photo{border-radius:28px;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.theme-studio .keyfacts li{border:1px dashed var(--accent)}
+
+/* Stonebridge Pottery */
+.theme-stonebridge{--bg:#102016;--ink:#eaf0e6;--muted:#a8b8a6;--accent:#d4121b;--accent2:#2a8a3a;--panel:#16291c;--line:rgba(212,18,27,.25);--font-head:"Cormorant Unicase",serif;--font-body:"Noto Serif",serif;--fs:18px;--head-weight:700;--radius:10px;--stroke:#f2d0c8;--mark-bg:#d4121b26;--mark-ink:#fff;--yr-ink:#d4121b;--bar-bg:#08100b;--photo-bg:linear-gradient(180deg,#f2f4f0 0 50%,#2a8a3a 50%)}
+.theme-stonebridge{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2760%27 height=%2760%27%3E%3Cpath d=%27M30 22 l2.4 5 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8z%27 fill=%27#d4121b%27 fill-opacity=%27.12%27/%3E%3C/svg%3E")}
+.theme-stonebridge .photo{border-radius:50% 50% 12px 12px/34% 34% 12px 12px;border:3px solid var(--accent)}
+.theme-stonebridge .keyfacts li{border:2px solid var(--ink);box-shadow:6px 6px 0 var(--accent)}
+.theme-stonebridge h1{text-transform:uppercase;letter-spacing:.05em;font-size:clamp(2rem,4.8vw,3.8rem)}
+.theme-stonebridge .hero-text::after{content:"◆";display:block;margin-top:1.1rem;color:var(--accent);letter-spacing:.6em;font-size:.8rem;border-top:1px solid var(--accent);padding-top:.5rem;width:220px}
+
+/* Selangor Pewter */
+.theme-selangor{--bg:#1a2024;--ink:#e8ecee;--muted:#a8b0b6;--accent:#c8102e;--accent2:#c9ccd2;--panel:#232a2f;--line:rgba(200,204,210,.24);--font-head:"Great Vibes",cursive;--font-body:"Jost",sans-serif;--fs:18px;--head-weight:400;--radius:10px;--stroke:#e8ecee;--mark-bg:#c8102e26;--mark-ink:#fff;--yr-ink:#c8102e;--bar-bg:#0e1215;--photo-bg:linear-gradient(135deg,#5a6268,#2b3035 45%,#8a939a 60%,#22262a)}
+.theme-selangor{background-image:radial-gradient(900px 500px at 85% -10%,#c8102e30,transparent 70%),radial-gradient(700px 400px at 0% 40%,#c9ccd21f,transparent 70%)}
+.theme-selangor .photo{border-radius:50%/44%;border:2px solid var(--accent);box-shadow:0 0 0 8px var(--panel),0 0 0 9px var(--accent)}
+.theme-selangor .keyfacts li{border:1px solid var(--line)}
+.theme-selangor .hero-text::after{content:"";display:block;margin-top:1.3rem;height:12px;width:240px;background:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724%27 height=%2712%27%3E%3Cpath d=%27M0 6 Q6 0 12 6 T24 6%27 fill=%27none%27 stroke=%27#c8102e%27 stroke-width=%272.4%27/%3E%3C/svg%3E") repeat-x}
+.theme-selangor h1{font-size:clamp(2.6rem,6.4vw,4.8rem)}
+
+/* Paşabahçe */
+.theme-pasabahce{--bg:#f2f7fb;--ink:#0b2238;--muted:#4a6078;--accent:#1d6fa8;--accent2:#c8102e;--panel:#fff;--line:rgba(11,34,56,.12);--font-head:"Bellota",sans-serif;--font-body:"Golos Text",sans-serif;--fs:18px;--head-weight:700;--radius:10px;--stroke:#0b2238;--mark-bg:#1d6fa826;--mark-ink:inherit;--yr-ink:#1d6fa8;--bar-bg:#0b2238;--photo-bg:radial-gradient(circle at 50% 50%,#fff 0 30%,#d8e8f4 31% 33%,#fff 34% 46%,#d8e8f4 47% 49%,#fff 50%)}
+.theme-pasabahce{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2780%27 height=%2724%27%3E%3Cpath d=%27M0 12 Q20 0 40 12 T80 12%27 fill=%27none%27 stroke=%27#1d6fa8%27 stroke-opacity=%27.12%27 stroke-width=%272%27/%3E%3C/svg%3E")}
+.theme-pasabahce .hero::before{content:"";position:absolute;left:0;right:0;top:-.6rem;height:6px;background:linear-gradient(90deg,var(--accent) 0 33%,var(--accent2) 33% 66%,var(--accent) 66%)}
+.theme-pasabahce .photo{border-radius:28px;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.theme-pasabahce .keyfacts li{border-top:4px solid var(--accent)}
+.theme-pasabahce .hero-text::after{content:"";display:block;margin-top:1.3rem;height:12px;width:240px;background:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724%27 height=%2712%27%3E%3Cpath d=%27M0 6 Q6 0 12 6 T24 6%27 fill=%27none%27 stroke=%27#1d6fa8%27 stroke-width=%272.4%27/%3E%3C/svg%3E") repeat-x}
